@@ -1,4 +1,4 @@
-# Hi, I'm Sara 👋
+# Hi, I'm Sara
 
 I'm a Business Analyst from Universidad EAFIT in Colombia. I like the part of a project where nobody is sure yet what the real problem is: talking to the people involved, writing down what they actually need, and then checking it against the data.
 
