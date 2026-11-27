@@ -1,6 +1,6 @@
 # Hi, I'm Sara
 
-I'm a Business Analyst from Universidad EAFIT in Colombia. I like the part of a project where nobody is sure yet what the real problem is: talking to the people involved, writing down what they actually need, and then checking it against the data.
+I'm an International Business student at Universidad EAFIT in Colombia, with an emphasis in data analytics. I like the part of a project where nobody is sure yet what the real problem is: talking to the people involved, writing down what they actually need, and then checking it against the data.
 
 Most of my projects start with a business question, like *where should a city place its ambulances?* or *why are customers unhappy?*, and end with a recommendation someone could act on. Along the way I write requirements, design databases, clean messy data and build the models or apps needed to answer it.
 
@@ -46,4 +46,4 @@ I combined a company's internal shipment data with an external provider's data, 
 
 ## Let's talk
 
-I'm looking for Business Analyst or Data Analyst roles where I can work close to the business. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/sara-henao-fern%C3%A1ndez-0736752a6/).
+I'm looking for a Business Analyst or Data Analyst internship, the last step before I graduate, where I can work close to the business. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/sara-henao-fern%C3%A1ndez-0736752a6/).
