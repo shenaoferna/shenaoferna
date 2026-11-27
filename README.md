@@ -35,7 +35,7 @@ I combined a company's internal shipment data with an external provider's data, 
 ## How I work
 
 - **I start with the question, not the tool.** Every project README explains the business problem first and the method second.
-- **I check my own results.** If a model can be validated by hand, I do it. If a number in my conclusions isn't calculated in the notebook, I add the calculation.
+- **Then I go from general to specific.** Before narrowing in, I dig into the data to understand the real story behind it. That exploration leads me to sharper questions, and those questions point me to the business's main problems and strengths.
 - **I write for the person who has to decide.** Findings end in concrete recommendations, with the trade-offs explained.
 
 ## Tools
